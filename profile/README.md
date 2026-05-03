@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00b4d8&height=250&section=header&text=LUMERA%20INNOVATION&fontSize=70&animation=fadeIn&fontAlignY=38" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3c5dfa&height=250&section=header&text=LUMERA%20INNOVATION&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%" />
 
 ### **Engineering the Future of Intelligence & Connectivity**
 *Bridging the gap between Silicon, Stream, and Cloud.*
@@ -63,5 +63,5 @@ We collaborate with visionaries looking to push the boundaries of what's possibl
 > *"The future belongs to systems that illuminate—not overwhelm. Lumera is stepping into that light."*
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00b4d8&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=3c5dfa&height=100&section=footer" />
 </p>
