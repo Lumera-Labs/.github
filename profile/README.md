@@ -52,7 +52,7 @@
 
 ## 📈 Engineering Velocity
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lumera-Labs&theme=tokyonight&hide_border=true" alt="Lumera Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LumeraLabs&theme=tokyonight&hide_border=true" alt="Lumera Streak Stats" />
 </p>
 
 ---
